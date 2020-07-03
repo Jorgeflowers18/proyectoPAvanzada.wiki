@@ -26,4 +26,5 @@ Al ser una evolución de Hadoop, Apache Spark es un motor de procesamiento distr
 
 # Bibliografía
 What is Spark SQL? (2020, 18 junio). Databricks. https://databricks.com/glossary/what-is-spark-sql
+
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
