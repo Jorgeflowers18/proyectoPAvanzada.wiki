@@ -1,10 +1,11 @@
 ## ¿Qué es Apache Spark?
 
-Apache spark es un framework desarrollado con fuente en el proyecto Apache, lo que significa que es Open Source, este framework es una evolución del Hadoop, ya que en Hadoop no se aprovechaba al máximo el procesamiento dividido. Consta de diferentes APIs y módulos los cuales ayudan a través de el ciclo de vida del dato, como es el soporte para análisis interactivo de datos con su estrecha relación con SQL.
+Apache spark es un framework desarrollado con fuente en el proyecto Apache, lo que significa que es Open Source, este framework es una evolución del Hadoop, ya que en Hadoop no se aprovechaba al máximo el procesamiento dividido. Como Macías, M., et. all (2016). declara, "spark es una plataforma diseñada para mejorar la velocidad y el rendimiento de las aplicaciones big data." Consta de diferentes APIs y módulos los cuales ayudan a través de el ciclo de vida del dato, como es el soporte para análisis interactivo de datos con su estrecha relación con SQL.
 
 ### ¿Quién creó Apache Spark?
 La idea del proyecto Apache Spark fue desarrollada por Matei Zaharia, informático especializado en grandes volúmenes de datos, sistemas distribuidos, y la computación en la nube. Es co-fundador y jefe de tecnología de Databricks, y un profesor asistente de ciencias de la computación en la Universidad de Stanford.
 Matei Zaharia desarrolló el código base en la  Universidad de California, Berkeley's AMPLab, después de esto decidió donar el código base de Spark a la Apache Software Foundation. 
+
 * * *
 
 ## ¿Cómo Funciona Apache Spark?
@@ -23,6 +24,6 @@ Al ser una evolución de Hadoop, Apache Spark es un motor de procesamiento distr
 
 * * *
 
-Bibliografía
-
+# Bibliografía
 What is Spark SQL? (2020, 18 junio). Databricks. https://databricks.com/glossary/what-is-spark-sql
+Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
