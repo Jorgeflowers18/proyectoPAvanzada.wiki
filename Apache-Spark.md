@@ -2,7 +2,21 @@
 
 Apache spark es un framework desarrollado con fuente en el proyecto Apache, lo que significa que es Open Source, este framework es una evolución del Hadoop, ya que en Hadoop no se aprovechaba al máximo el procesamiento dividido. Consta de diferentes APIs y módulos los cuales ayudan a través de el ciclo de vida del dato, como es el soporte para análisis interactivo de datos con su estrecha relación con SQL.
 
-***
+* * *
 
 ## ¿Cómo Funciona Apache Spark?
 Al ser una evolución de Hadoop, Apache Spark es un motor de procesamiento distribuido, es decir organiza el procesamiento de un gran volumen de datos en una red de computadoras llamada _cluster_, aunque tenga un funcionamiento parecido al de Hadoop, Spark no almacena datos, este es la clave de su velocidad y eficiencia, pues su procesamiento ocurre en memoria.
+
+* * *
+
+## Características de Apache Spark
+
+* Está integrado con Apache Hadoop.
+* Trabaja en memoria, con lo que se consigue mucha mayor velocidad de procesamiento.
+* También permite trabajar en disco. De esta manera si por ejemplo tenemos un fichero muy grande o una cantidad de información que no cabe en memoria, la herramienta permite almacenar parte en disco, lo que hace perder velocidad. Esto hace que tengamos que intentar encontrar el equilibrio entre lo que se almacena en memoria y lo que se almacena en disco, para tener una buena velocidad y para que el coste no sea demasiado elevado, ya que la memoria siempre es bastante más cara que el disco.
+* Nos proporciona API para Java, Scala, Python y R.
+* Permite el procesamiento en tiempo real, con un módulo llamado Spark Streaming, que combinado con Spark SQL nos va a permitir el procesamiento en tiempo real de los datos. Conforme vayamos inyectando los datos podemos ir transformándolos y volcándolos a un resultado final.
+* Resilient Distributed Dataset (RDD): Usa la evaluación perezosa, lo que significa es que todas las transformaciones que vamos realizando sobre los RDD, no se resuelven, si no que se van almacenando en un grafo acíclico dirigido (DAG), y cuando ejecutamos una acción, es decir, cuando la herramienta no tenga más opción que ejecutar todas las transformaciones, será cuando se ejecuten. Esto es un arma de doble filo, ya que tiene una ventaja y un inconveniente. La ventaja es que se gana velocidad al no ir realizando las transformaciones continuamente, sino solo cuando es necesario. El inconveniente es que si alguna transformación eleva algún tipo de excepción, la misma no se va a detectar hasta que no se ejecute la acción, por lo que es más difícil de debuggear o programar.
+
+* * *
+
