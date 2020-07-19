@@ -41,3 +41,5 @@ Apache Spark está desplazando por completo a Hadoop, aun más debido a que Spar
 # Bibliografía
 
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
+
+Apache Spark: una herramienta clave para Big Data. (2020, 7 mayo). unirRevista. https://www.unir.net/ingenieria/revista/noticias/apache-spark-big-data/549204985652/
