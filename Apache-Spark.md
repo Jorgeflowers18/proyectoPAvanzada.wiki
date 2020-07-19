@@ -24,6 +24,20 @@ Al ser una evolución de Hadoop, Apache Spark es un motor de procesamiento distr
 
 * * *
 
+## ¿En donde se utiliza Apache Spark?
+
+Apache Spark está desplazando por completo a Hadoop, aun más debido a que Spark se basa en Hadoop, Apache Spark es la solución líder en el campo del análisis y procesamiento de datos en Big Data y Machine Learning, posee más de mil contribuyentes de más de 250 organizaciones diferentes.
+
+### Las principales ventaja de Apache Spark en Big Data son:
+
+-Velocidad: su diseño se ha enfocado en optimizar el rendimiento en el procesamiento de datos a gran escala, aprovechando conceptos como el procesamiento en memoria y otras optimizaciones. Es una 100 veces más rápido que Hadoop y además consiguió el récord mundial de clasificación de datos a gran escala almacenados en disco.
+
+-Facilidad de uso: dispone de APIs sencillas de utilizar para trabajar con grandes conjuntos de datos. Tiene más de 100 operadores para transformarlos y manipular datos semiestructurados.
+
+-Motor unificado: viene empaquetado con bibliotecas de nivel superior, que incluyen soporte para consultas SQL, transmisión de datos, aprendizaje automático y procesamiento de gráficos. Estas bibliotecas estándar aumentan la productividad del desarrollador y se pueden combinar sin problemas para crear flujos de trabajo complejos.
+
+
+
 # Bibliografía
 
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
