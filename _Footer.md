@@ -1,1 +1,1 @@
-Proyecto de Programación Avanzada - cuarto ciclo de Ingeniería en Ciencias de la Computación
+Proyecto de Programación Avanzada - IV Ciclo de Ingeniería en Ciencias de la Computación
