@@ -42,7 +42,7 @@ Apache Spark está desplazando por completo a Hadoop, aun más debido a que Spar
 
 ## Instalación de Apache Spark
 
-Para poder hacer uso de Apache Spark primero debemos contar con ciertos requisitos.
+Primeramente vamos a indicar los requisitos para su instalación de forma local en nuestro computador:
 
 ### Requisitos
 
@@ -56,10 +56,20 @@ Recuerde verificar luego de la instalación que se encuentre disponible en el PA
 
 2. [Scala](https://www.scala-lang.org/download/) en donde igualmente como requisito necesita tener previamente Java 8 JDK instalado y se puede realizar su instalación según la documentación del vínculo enlazado, en este caso únicamente se realizó la descarga de [sbt](https://www.scala-sbt.org/download.html?_ga=2.79633245.895699545.1595206255-894039967.1595206169) que es una herramienta de compilación de código abierto para proyectos tanto de Scala y Java, similar a Maven.
 
+Una vez descargados o instalados los requisitos podemos proceder a la instalación de Apache Spark.
+
 ### Instalación y ejecución
 
+#### Instalación
 
+La documentación respectiva respecto a Spark la podemos encontrar desde su [página web](https://spark.apache.org/), en este caso para su instalación debemos dirigirnos a la pestaña _Download_.
 
+![https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/installSpark.PNG?raw=true](Download Apache Spark)
+
+#### Ejecución
+
+Todo lo que necesitamos para ejecutar nuestra instalación de Apache Spark se encuentra dentro de su carpeta de instalación, específicamente en la carpeta 
+denominada _bin_
 # Bibliografía
 
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
