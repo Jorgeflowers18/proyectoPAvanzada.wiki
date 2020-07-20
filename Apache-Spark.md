@@ -40,20 +40,23 @@ Apache Spark está desplazando por completo a Hadoop, aun más debido a que Spar
 
 ***
 
-## Descarga e instalación
+## Instalación de Apache Spark
 
 Para poder hacer uso de Apache Spark primero debemos contar con ciertos requisitos.
 
+### Requisitos
+
 1. Para la ejecución de Apache Spark es necesario que tenga instalada la Máquina Virtual de Java (JVM, por sus siglas en inglés), según la documentación de Spark funciona con **Java 8 o superior**, para verificar si se tiene instalado y su versión únicamente se debe dirigir a consola y digitar `java -version`.
 
-
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/verificacionJava.PNG?raw=true" width = "700"> </p>
 
 En este caso empleamos la [versión 8 de Java](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) y por la arquitectura de nuestro ordenador empleamos la versión de **64 bits**.
 
 Recuerde verificar luego de la instalación que se encuentre disponible en el PATH, adicionalmente también es necesaria la variable de entorno JAVA_HOME apuntando correctamente a la carpeta de instalación de Java.
 
-2. Scala
-1. 
+2. [Scala](https://www.scala-lang.org/download/) en donde igualmente como requisito necesita tener previamente Java 8 JDK instalado y se puede realizar su instalación según la documentación del vínculo enlazado, en este caso únicamente se realizó la descarga de [sbt](https://www.scala-sbt.org/download.html?_ga=2.79633245.895699545.1595206255-894039967.1595206169) que es una herramienta de compilación de código abierto para proyectos tanto de Scala y Java, similar a Maven.
+
+### Instalación y ejecución
 
 
 
