@@ -28,6 +28,18 @@ La mayoría de los expertos definen el big data
 * **VERACIDAD**: Hace referencia a la confiabilidad de los datos
 * **VALOR**: El análisis de los datos permite generar estrategias que beneficien a las empresas.
 
+### Herramientas
+
+Aquí se muestra algunas de las herramientas empleadas hasta la actualidad para realizar análisis de Big Data, inicialmente mencionaremos a Hadoop al ser una de las herramientas no convencionales para tratar esta cantidad de datos.
+
+* **HADOOP:** Herramienta de código abierto que permite gestionar, analizar y procesar los datos. EMplea MapReduce, un modelo de programación que da soporte a la computación paralela.
+* **NoSQL:** Compensa su falta de garantía sobre la integridad de los datos mediante su escalabilidad y rendimiento.
+* **SPARK:** Framework de computación en clúster de código que permite trabajar en diferentes lenguaje, como es el caso de este proyecto que emplea Java, Scala y SQL; también da soporte para Python y R.
+* **STORM:** Sistema de código libre que permite procesar flujos ilimitados de datos en tiempo real en cualquier lenguaje de programación.
+* **HIVE:** Infraestructura de Data WareHouse construida sobre Hadoop para facilitar la visualización y trabajo sobre los datos contenidos mediante SQL.
+* **R:** Lenguaje de programación empleado para el análisis de datos de forma estadística, permite generar gráficos y puede ser integrado con otras bases de datos.
+* **D3.js:** Como su extensión lo indica .js pertenece a JavaScript, esta biblioteca emplea visualizaciones interactivas con el usuario sobre datos en navegadores web, mediante HTML, SVG y CSS.
+
 ***
 
 ## Tipos de Big Data
@@ -35,7 +47,7 @@ La mayoría de los expertos definen el big data
 Los tipos se dan según su criterio
 
 * Procedencia:
-1. Web y Redes Sociales: Información generada por la actividad de los usuariso en las redes sociales o los buscadores.
+1. Web y Redes Sociales: Información generada por la actividad de los usuarios en las redes sociales o los buscadores.
 2. Machine-to-Machine: Datos generados a partir de la comunicación entre sensores inteligentes integrados en objetos de uso cotidiano.
 3. Transacciones: Registros de facturación, llamadas o transacción entre cuentas.
 4. Biométricos: Generado por tecnología de identificación de personas mediante reconocimiento facial, huellos dactilares, reconocimiento de iris o mediante información genética.
