@@ -6,10 +6,11 @@ Se hace referencia a una cantidad enorme de datos existentes dentro de un datase
 
 Su complejidad radica en gran parte por los datos generados que se encuentran tanto de forma no estructurada como estructurada, como por ejemplo un dataset de una red social como Twitter, Facebook, información brindada por dispositivos, etc. Según la empresa Gartner (s.f) el big data "[...] son activos de información de gran volumen, alta velocidad y/o gran variedad que exigen formas innovadoras y rentables de procesamiento de información que permiten obtener información mejorada, la toma de decisiones y la automatización de procesos".
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_empresas.png?raw=true" width = "700"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_empresas.png?raw=true" width = "500"> </p>
 
+Se lo emplea mayormente en empresas esto le permite solucionar problemas que antes no era posible debido a la incapacidad de analizar los datos que requerían, así mismo permite idear nuevas estrategias de negocios en base al análisis, en otras palabras la importancia del big data en las empresas radica en conducir a la decisión más óptima y movimientos de negocio estratégico.
 
-Por lo tanto al existir datos de mayor variedad y cuyo volumen es creciente los software de procesamiento de datos convencional no será de utilidad al no poder procesarlos y mucho menos hacerlo a una velocidad óptima. A todo esto se le conoce como **Las tres V**
+Por lo tanto al existir datos de mayor variedad y cuyo volumen es creciente los software de procesamiento de datos convencional no será de utilidad al no poder procesarlos y mucho menos hacerlo a una velocidad óptima para proporcionar un punto de referencia que permita identificar los problemas de una forma más comprensible. A todo esto se le conoce como **Las tres V**
 
 
 
