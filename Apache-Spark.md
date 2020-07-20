@@ -66,14 +66,22 @@ La documentación respectiva respecto a Spark la podemos encontrar desde su [pá
 
 ![](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/installSpark.PNG?raw=true)
 
-Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algún versión que contenga la palabra **preview** ya que son versiones de prueba y puede no ser muy estable. Adicionalmente se debe elergir el paquete y podemos proceder al link generado según las especificaciones brindadas
-
-
+Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algún versión que contenga la palabra **preview** ya que son versiones de prueba y puede no ser muy estable. Adicionalmente se debe elergir el paquete y podemos proceder al link generado según las especificaciones brindadas donde nos redirigirá al sitio web con el archivo a descargar.
 
 #### Ejecución
 
+Primeramente debemos seleccionar el directorio, ahí es donde procedemos a descomprimir el archivo WinRAR descargado y va a contener elementos como los siguientes según lo descargado que en este caso fue la versión de Spark 2.4.6 con el paquete Hadoop 2.7:
+
+
+
 Todo lo que necesitamos para ejecutar nuestra instalación de Apache Spark se encuentra dentro de su carpeta de instalación, específicamente en la carpeta 
-denominada _bin_
+denominada _bin_ que es donde se encuentra el archivo para ejecutar nuestro entorno.
+
+
+
+Procedemos a copiar la ruta del directorio de spark, de la carpeta bin específicamente y nos dirigimos a la misma desde consola con el comando cd, por ejemplo: `cd C:\Users\luisf\spark-2.4.6-bin-hadoop2.7\bin` una vez que nos encontremos en la carpeta digitamos `spark-shell.cmd` y verificamos que se abre correctamente mostrando lo siguiente:
+
+
 
 # Bibliografía
 
