@@ -8,7 +8,9 @@ Su complejidad radica en gran parte por los datos generados que se encuentran de
 
 Para tener una mejor idea de la cantidad de datos que deben ser tratados se puede ejemplificar mediante el área de la salud, específicamente en los hospitales.
 
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_salud.png?raw=true" width = "500"> </p>
 
+Generalizando, el proceso consiste en: La recolección de la mayor cantidad de datos posibles tantos los que provee el usuario inicialmente brinda para su historial clínico así como los datos que son recolectados de cada cita médica, la frecuencia de los mismos, enfermedades, diagnósticos. Específicamente el proceso es mucho más extenso, empezando por la codificación del material genético para tener un campo más amplio de los antecedentes médicos tanto del usuario como de sus predecesores para en base a este análisis poder identificar la mejor estrategia para prevenir enfermedades especialmente crónicas como es el cuidado de la dieta, identificar posibles alergias a variables del entorno mediante el monitoreo de los usuarios, analizando los datos brindados por los aparatos electrónicos de uso médico como el análisis de patrones de respiración.
 
 ### Las tres V del Big Data
 
