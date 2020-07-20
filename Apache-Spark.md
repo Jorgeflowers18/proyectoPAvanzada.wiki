@@ -145,6 +145,15 @@ Luego de correr las sentencias respectivamente se presentan las salidas:
 
 ![Esquema2](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/spark_ejemplo2.png?raw=true)
 
+Así mismo podemos usar otras sentencias de tipo Scala empleando el DSL (Domain Specific Language) de SQL, como por ejemplo:
+
+* `.count()`
+* `.select()`
+* `.distinct()`
+* `.desc()`
+
+Esto con el objetivo de aumentar la precisión de las consultas.
+
 # Bibliografía
 
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
