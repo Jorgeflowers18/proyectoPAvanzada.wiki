@@ -6,7 +6,7 @@ Los orígenes de los grandes conjuntos de datos se remontan a las décadas de lo
 
 A partir de esa problemática fue necesario desarrollar Hadoop con el objetivo de poder almacenar y analizar los datos recopilados, actualmente incluso se emplea Spark. Estos marcos de código facilitan el uso de los datos y más aún en la actualidad donde la tecnología es una herramienta indispensable tanto para la comunicación como para la investigación o el entretenimiento por lo que la cantidad de datos recopilados es mucho mayor.
 
-![RedesSociales_BigData](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_redesSociales.png?raw=true)
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_redesSociales.png?raw=true" width = "500"> </p>
 
 Esto se puede evidenciar por ejemplo en la plataforma YouTube, en donde inicialmente al usuario le aparece recomendaciones generales pero conforme el usuario realiza búsquedas, visualiza videos, reacciones y comentarios realizados a los mismos la página de inicio se ve afectada en el sentido de que cada que el usuario vuelve a acceder a la plataforma las sugerencias son realizadas en base al historial del usuario, es decir en base a las interacciones y los datos recopilados del usuario incluso para la publicidad mostrada al mismo
 
@@ -28,6 +28,27 @@ La mayoría de los expertos definen el big data
 * **VERACIDAD**: Hace referencia a la confiabilidad de los datos
 * **VALOR**: El análisis de los datos permite generar estrategias que beneficien a las empresas.
 
+***
+
+## Tipos de Big Data
+
+Los tipos se dan según su criterio
+
+* Procedencia:
+1. Web y Redes Sociales: Información generada por la actividad de los usuariso en las redes sociales o los buscadores.
+2. Machine-to-Machine: Datos generados a partir de la comunicación entre sensores inteligentes integrados en objetos de uso cotidiano.
+3. Transacciones: Registros de facturación, llamadas o transacción entre cuentas.
+4. Biométricos: Generado por tecnología de identificación de personas mediante reconocimiento facial, huellos dactilares, reconocimiento de iris o mediante información genética.
+5. Generados por personas: Mediante servicios de comunicación (mensajería o llamadas).
+6. Generados por organizaciones: Datos relacionados con medioambiente, estadísticas gubernamentales sobre población, historial clínico, etc.
+
+* Estructura:
+
+1. Semiestructurados: Datos almacenados según una cierta estructura flexible y metadatos definidos, ej: json, csv, etc.
+2. No estructurados: No tienen un formato específico, como ficheros de texto o contenido multimedia.
+
+***
+
 ## Importancia
 
 <p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_empresas.png?raw=true" width = "500"> </p>
@@ -41,6 +62,7 @@ Para tener una mejor idea de la cantidad de datos que deben ser tratados y la im
 Generalizando, el proceso consiste en: La recolección de la mayor cantidad de datos posibles tantos los que provee el usuario inicialmente brinda para su historial clínico así como los datos que son recolectados de cada cita médica, la frecuencia de los mismos, enfermedades, diagnósticos. Específicamente el proceso es mucho más extenso, empezando por la codificación del material genético para tener un campo más amplio de los antecedentes médicos tanto del usuario como de sus predecesores para en base a este análisis poder identificar la mejor estrategia para prevenir enfermedades especialmente crónicas como es el cuidado de la dieta, identificar posibles alergias a variables del entorno mediante el monitoreo de los usuarios, analizando los datos brindados por los aparatos electrónicos de uso médico como el análisis de patrones de respiración.
 
 ## BIBLIOGRAFÍA
+
 * PowerData, G. (s. f.). Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad. PowerData. https://www.powerdata.es/big-data
 
 * Carisio, E. (s.f.). ¿Qué es Big Data y para qué sirve? Ejemplos de uso. https://blog.mdcloud.es/que-es-big-data-y-para-que-sirve/
