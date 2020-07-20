@@ -20,7 +20,9 @@ Su complejidad radica en gran parte por los datos generados que se encuentran de
 
 ### Las cinco V del Big Data
 
-La mayoría de los expertos definen el big data
+La mayoría de los expertos definen el big data mediante estos cinco criterios:
+
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/V_BigData.png?raw=true" width = "600"> </p>
 
 * **VOLUMEN**: El tamaño para ser considerado Big no está definido por lo tanto respecto al volumen es considerado cuando ya no es posible trabajarlo mediante herramientas convencionales.
 * **VELOCIDAD**: Hace referencia al aumento constante de los datos generados con cierta frecuencia y que requieren de una respuesta en tiempo real.
