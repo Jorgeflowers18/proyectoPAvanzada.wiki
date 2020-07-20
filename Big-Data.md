@@ -2,17 +2,21 @@ En el presente proyecto se centra en el Big Data, pero primeramente debemos ente
 
 ## Definición
 
-Se hace referencia a una cantidad enorme de datos existentes dentro de un dataset que por lo tanto no es posible capturar o procesar su análisis mediante herramientas convencionales como lo son las bases de datos relacionales, paquetes de visualización, etc. Normalmente el tamaño para considerar al conjunto de datos no está definido. Sin embargo se considera que respecto al tamaño va desde los 30 - 50 Terabytes a varios Petabytes.
+Se hace referencia a una cantidad enorme de datos existentes dentro de un dataset que por lo tanto no es posible capturar o procesar su análisis mediante herramientas convencionales como lo son las bases de datos relacionales, paquetes de visualización, etc. Normalmente el tamaño para considerar al conjunto de datos no está definido, adicionalmente sse considera que respecto al tamaño va desde los 30 - 50 Terabytes a varios Petabytes aunque eso no se encuentra definido.
 
-Su complejidad radica en gran parte por los datos generados que se encuentran tanto de forma no estructurada como estructurada, como por ejemplo un dataset de una red social como Twitter, Facebook, información brindada por dispositivos, etc. Según la empresa Gartner (s.f) el big data "[...] son activos de información de gran volumen, alta velocidad y/o gran variedad que exigen formas innovadoras y rentables de procesamiento de información que permiten obtener información mejorada, la toma de decisiones y la automatización de procesos".
+Su complejidad radica en gran parte por los datos generados que se encuentran de forma no estructurada y puede ser necesario complementarlo con datos estructurados para poder procesarlos. Todos estos datos son proporcionados especialmente , como por ejemplo un dataset de una red social como Twitter, Facebook, información brindada por dispositivos, etc. Según la empresa Gartner (s.f) el big data "[...] son activos de información de gran volumen, alta velocidad y/o gran variedad que exigen formas innovadoras y rentables de procesamiento de información que permiten obtener información mejorada, la toma de decisiones y la automatización de procesos".
+
+Para tener una mejor idea de la cantidad de datos que deben ser tratados se puede ejemplificar mediante el área de la salud, específicamente en los hospitales.
+
+
+
+### Las tres V del Big Data
+
+## Importancia
 
 <p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_empresas.png?raw=true" width = "500"> </p>
 
 Se lo emplea mayormente en empresas esto le permite solucionar problemas que antes no era posible debido a la incapacidad de analizar los datos que requerían, así mismo permite idear nuevas estrategias de negocios en base al análisis, en otras palabras la importancia del big data en las empresas radica en conducir a la decisión más óptima y movimientos de negocio estratégico.
-
-Por lo tanto al existir datos de mayor variedad y cuyo volumen es creciente los software de procesamiento de datos convencional no será de utilidad al no poder procesarlos y mucho menos hacerlo a una velocidad óptima para proporcionar un punto de referencia que permita identificar los problemas de una forma más comprensible. A todo esto se le conoce como **Las tres V**
-
-
 
 ## BIBLIOGRAFÍA
 * PowerData, G. (s. f.). Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad. PowerData. https://www.powerdata.es/big-data
