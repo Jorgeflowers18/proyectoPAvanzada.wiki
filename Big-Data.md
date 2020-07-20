@@ -6,8 +6,15 @@ Se hace referencia a una cantidad enorme de datos existentes dentro de un datase
 
 Su complejidad radica en gran parte por los datos generados que se encuentran de forma no estructurada y puede ser necesario complementarlo con datos estructurados para poder procesarlos. Todos estos datos son proporcionados especialmente , como por ejemplo un dataset de una red social como Twitter, Facebook, información brindada por dispositivos, etc. Según la empresa Gartner (s.f) el big data "[...] son activos de información de gran volumen, alta velocidad y/o gran variedad que exigen formas innovadoras y rentables de procesamiento de información que permiten obtener información mejorada, la toma de decisiones y la automatización de procesos".
 
+### Las cinco V del Big Data
 
-### Las tres V del Big Data
+La mayoría de 
+
+* **VOLUMEN**: El tamaño para ser considerado Big no está definido por lo tanto respecto al volumen es considerado cuando ya no es posible trabajarlo mediante herramientas convencionales.
+* **VELOCIDAD**
+* **VARIEDAD**
+* **VERACIDAD**
+* **VALOR**
 
 ## Importancia
 
