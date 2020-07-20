@@ -38,6 +38,23 @@ Apache Spark está desplazando por completo a Hadoop, aun más debido a que Spar
 
 -Motor unificado: viene empaquetado con bibliotecas de nivel superior, que incluyen soporte para consultas SQL, transmisión de datos, aprendizaje automático y procesamiento de gráficos. Estas bibliotecas estándar aumentan la productividad del desarrollador y se pueden combinar sin problemas para crear flujos de trabajo complejos.
 
+***
+
+## Descarga e instalación
+
+Para poder hacer uso de Apache Spark primero debemos contar con ciertos requisitos.
+
+1. Para la ejecución de Apache Spark es necesario que tenga instalada la Máquina Virtual de Java (JVM, por sus siglas en inglés), según la documentación de Spark funciona con **Java 8 o superior**, para verificar si se tiene instalado y su versión únicamente se debe dirigir a consola y digitar `java -version`.
+
+
+
+En este caso empleamos la [versión 8 de Java](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) y por la arquitectura de nuestro ordenador empleamos la versión de **64 bits**.
+
+Recuerde verificar luego de la instalación que se encuentre disponible en el PATH, adicionalmente también es necesaria la variable de entorno JAVA_HOME apuntando correctamente a la carpeta de instalación de Java.
+
+2. Scala
+1. 
+
 
 
 # Bibliografía
@@ -45,3 +62,6 @@ Apache Spark está desplazando por completo a Hadoop, aun más debido a que Spar
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
 
 Apache Spark: una herramienta clave para Big Data. (2020, 7 mayo). unirRevista. https://www.unir.net/ingenieria/revista/noticias/apache-spark-big-data/549204985652/
+
+Apache Spark. (n.d.). Apache Spark. Lightning-fast unified analytics engine. https://spark.apache.org/
+
