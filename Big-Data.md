@@ -1,5 +1,17 @@
 En el presente proyecto se centra en el Big Data, pero primeramente debemos entender a qué nos referimos con Big Data.
 
+## Historia
+
+Los orígenes de los grandes conjuntos de datos se remontan a las décadas de los 70 que es donde se empezaron a formar los primeros centros de datos así como el desarrollo de bases de datos relacionales, es decir los conjuntos de entidades con las mismas propiedades. Eso se podría definir como los inicios, sin embargo la cantidad de datos generados se vio en gran aumento especialmente en la redes sociales por la cantidad de datos generadas por los usuarios respectivamente e incluso en otros servicios online.
+
+A partir de esa problemática fue necesario desarrollar Hadoop con el objetivo de poder almacenar y analizar los datos recopilados, actualmente incluso se emplea Spark. Estos marcos de código facilitan el uso de los datos y más aún en la actualidad donde la tecnología es una herramienta indispensable tanto para la comunicación como para la investigación o el entretenimiento por lo que la cantidad de datos recopilados es mucho mayor.
+
+![RedesSociales_BigData](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_redesSociales.png?raw=true)
+
+Esto se puede evidenciar por ejemplo en la plataforma YouTube, en donde inicialmente al usuario le aparece recomendaciones generales pero conforme el usuario realiza búsquedas, visualiza videos, reacciones y comentarios realizados a los mismos la página de inicio se ve afectada en el sentido de que cada que el usuario vuelve a acceder a la plataforma las sugerencias son realizadas en base al historial del usuario, es decir en base a las interacciones y los datos recopilados del usuario incluso para la publicidad mostrada al mismo
+
+***
+
 ## Definición
 
 Se hace referencia a una cantidad enorme de datos existentes dentro de un dataset que por lo tanto no es posible capturar o procesar su análisis mediante herramientas convencionales como lo son las bases de datos relacionales, paquetes de visualización, etc. Normalmente el tamaño para considerar al conjunto de datos no está definido, adicionalmente sse considera que respecto al tamaño va desde los 30 - 50 Terabytes a varios Petabytes aunque eso no se encuentra definido.
@@ -8,13 +20,13 @@ Su complejidad radica en gran parte por los datos generados que se encuentran de
 
 ### Las cinco V del Big Data
 
-La mayoría de 
+La mayoría de los expertos definen el big data
 
 * **VOLUMEN**: El tamaño para ser considerado Big no está definido por lo tanto respecto al volumen es considerado cuando ya no es posible trabajarlo mediante herramientas convencionales.
-* **VELOCIDAD**
-* **VARIEDAD**
-* **VERACIDAD**
-* **VALOR**
+* **VELOCIDAD**: Hace referencia al aumento constante de los datos generados con cierta frecuencia y que requieren de una respuesta en tiempo real.
+* **VARIEDAD**: Los diferentes formatos en los que se encuentran los datos.
+* **VERACIDAD**: Hace referencia a la confiabilidad de los datos
+* **VALOR**: El análisis de los datos permite generar estrategias que beneficien a las empresas.
 
 ## Importancia
 
