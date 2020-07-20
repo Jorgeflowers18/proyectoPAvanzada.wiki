@@ -73,6 +73,8 @@ Para tener una mejor idea de la cantidad de datos que deben ser tratados y la im
 
 Generalizando, el proceso consiste en: La recolección de la mayor cantidad de datos posibles tantos los que provee el usuario inicialmente brinda para su historial clínico así como los datos que son recolectados de cada cita médica, la frecuencia de los mismos, enfermedades, diagnósticos. Específicamente el proceso es mucho más extenso, empezando por la codificación del material genético para tener un campo más amplio de los antecedentes médicos tanto del usuario como de sus predecesores para en base a este análisis poder identificar la mejor estrategia para prevenir enfermedades especialmente crónicas como es el cuidado de la dieta, identificar posibles alergias a variables del entorno mediante el monitoreo de los usuarios, analizando los datos brindados por los aparatos electrónicos de uso médico como el análisis de patrones de respiración.
 
+En conclusión, el análisis de Big Data ayuda a las organizaciones a aprovechar sus datos para crear nuevas estrategias y abre más oportunidades a la misma ya que podría mejorar las ganancias de la empresa al reducir costos al emplear tecnologías basadas en la nube así mismo por la velocidad de estos software no convencionales permiten dar una respuesta más veloz volviendo a la decisión a tomar más eficaz y finalmente estos datos extraídos dan el aporte de la innovación al encontrar las necesidades de los clientes para permitir ideas nuevas ideas de productos o servicioss.
+
 ## BIBLIOGRAFÍA
 
 * PowerData, G. (s. f.). Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad. PowerData. https://www.powerdata.es/big-data
