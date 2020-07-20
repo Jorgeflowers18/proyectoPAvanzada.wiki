@@ -62,14 +62,19 @@ Una vez descargados o instalados los requisitos podemos proceder a la instalaci�
 
 #### Instalación
 
-La documentación respectiva respecto a Spark la podemos encontrar desde su [página web](https://spark.apache.org/), en este caso para su instalación debemos dirigirnos a la pestaña _Download_.
+La documentación respectiva respecto a Spark la podemos encontrar desde su [página web](https://spark.apache.org/), en este caso para su instalación debemos dirigirnos a la pestaña _Download_, vamos a fijarnos específicamente en:
 
-![https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/installSpark.PNG?raw=true](Download Apache Spark)
+![](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/installSpark.PNG?raw=true)
+
+Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algún versión que contenga la palabra **preview** ya que son versiones de prueba y puede no ser muy estable. Adicionalmente se debe elergir el paquete y podemos proceder al link generado según las especificaciones brindadas
+
+
 
 #### Ejecución
 
 Todo lo que necesitamos para ejecutar nuestra instalación de Apache Spark se encuentra dentro de su carpeta de instalación, específicamente en la carpeta 
 denominada _bin_
+
 # Bibliografía
 
 Macías, M., Gómez, M., Tous, R., & Torres, J. (2016). Introducción a Apache Spark. Editorial UOC.
