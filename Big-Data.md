@@ -42,6 +42,21 @@ Aquí se muestra algunas de las herramientas empleadas hasta la actualidad para 
 * **R:** Lenguaje de programación empleado para el análisis de datos de forma estadística, permite generar gráficos y puede ser integrado con otras bases de datos.
 * **D3.js:** Como su extensión lo indica .js pertenece a JavaScript, esta biblioteca emplea visualizaciones interactivas con el usuario sobre datos en navegadores web, mediante HTML, SVG y CSS.
 
+### Funcionamiento
+
+Principalmente se toma en cuenta la cantidad de información acumulada sin olvidar que los datos son variados respecto a su tipo y a su origen según las aplicaciones de las cuales son extraídas. Este proceso consiste en:
+
+* Incorporar los datos
+* Procesar los datos
+* Verificar que el formato de los datos sea el indicado
+* Verificar la disponibilidad de los datos para su uso
+
+Una vez que los datos son obtenidos se requiere de un lugar para su almacenamiento, por su peso es más eficiente almacenarlos en la nube por su compatibilidad con los requisitos tecnológicos actuales y todo esto según la preferencia y los motores de procesamiento necesarios para esta tarea.
+
+Luego procedemos a realizar el análisis de los datos para tener una idea o una visión más completa sobre en que poder centrarse, mientras sea mayor la exploración de datos se puede descubrir más estrategias que implementar tanto para la mejora como para corrección de errores.
+
+Finalmente es posible construir modelos de datos con aprendizaje automático e inteligencia artificial
+
 ***
 
 ## Tipos de Big Data
