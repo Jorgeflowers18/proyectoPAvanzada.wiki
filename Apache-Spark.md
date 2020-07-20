@@ -97,9 +97,9 @@ Para el presente proyecto se emplea principalmente el lenguaje de programación 
 
 1. Importamos las librerías, necesitamos de otras librerías para realizar ciertas consultas por lo tanto usamos la sentencia `import` para emplear funciones de tipo sql, en este caso:
 
-`import sqlContext.implicits._`
-`import org.apache.spark.sql.functions._`
-`import org.apache.spark.sql.types._`
+* `import sqlContext.implicits._`
+* `import org.apache.spark.sql.functions._`
+* `import org.apache.spark.sql.types._`
 
 2. Creamos el esquema a emplear declarando la variable mediante `val` e indicamos su estructura:
 
@@ -134,6 +134,9 @@ Para el presente proyecto se emplea principalmente el lenguaje de programación 
           .csv("C:/Proyecto/Datos_ENEMDU_PEA_v2.csv")`
 
 Y para ejemplificar una consulta dentro del dataset primero vamos a imprimir el esquema del mismo y finalmente consultar **¿CUÁL ES EL GRUPO ÉTNICO CON MENOR REMUNERACIÓN?**:
+
+1. `data.printSchema`
+2. `data.groupBy("etnia").avg("ingreso_laboral").sort($"avg(ingreso_laboral)").show(1, false)`
 
 
 
