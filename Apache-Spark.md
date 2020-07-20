@@ -72,16 +72,70 @@ Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algú
 
 Primeramente debemos seleccionar el directorio, ahí es donde procedemos a descomprimir el archivo WinRAR descargado y va a contener elementos como los siguientes según lo descargado que en este caso fue la versión de Spark 2.4.6 con el paquete Hadoop 2.7:
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/captura_carpetaSpark.PNG" width = "600"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/captura_carpetaSpark.PNG" width = "700"> </p>
 
 Todo lo que necesitamos para ejecutar nuestra instalación de Apache Spark se encuentra dentro de su carpeta de instalación, específicamente en la carpeta 
 denominada _bin_ que es donde se encuentra el archivo para ejecutar nuestro entorno.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/captura_binSpark.PNG" width = "600"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/captura_binSpark.PNG" width = "700"> </p>
 
 Procedemos a copiar la ruta del directorio de spark, de la carpeta bin específicamente y nos dirigimos a la misma desde consola con el comando cd, por ejemplo: `cd C:\Users\luisf\spark-2.4.6-bin-hadoop2.7\bin` una vez que nos encontremos en la carpeta digitamos `spark-shell.cmd` y verificamos que se abre correctamente mostrando lo siguiente:
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/ejecucionSpark.PNG" width = "600"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/ejecucionSpark.PNG" width = "700"> </p>
+
+## Manejo
+
+Como se pudo observar la ejecución de Apache Spark se lo realiza mediante consola por lo que el manejo del mismo funciona de la misma forma, primeramente debemos ejecutar el **spark-shell** desde consola y la ventaja de la misma es que podemos escribir aplicaciones rápidamente según el lenguaje ya que debemos tener en cuenta que Apache Spark puede trabajar en:
+
+* Java
+* Scala
+* Python
+* R
+* SQL
+
+Para el presente proyecto se emplea principalmente el lenguaje de programación [Scala](https://docs.scala-lang.org/#). En otras palabras al emplear al framework de Spark la sintaxis que se emplea será según el lenguaje de programación. Vamos a ejemplificar lo dicho, primeramente usaremos como base el dataset extraído del INEC sobre la encuesta ENEMDU.
+
+1. Importamos las librerías, necesitamos de otras librerías para realizar ciertas consultas por lo tanto usamos la sentencia `import` para emplear funciones de tipo sql, en este caso:
+
+`import sqlContext.implicits._`
+`import org.apache.spark.sql.functions._`
+`import org.apache.spark.sql.types._`
+
+2. Creamos el esquema a emplear declarando la variable mediante `val` e indicamos su estructura:
+
+`val mySchema = StructType(
+    Array(
+        StructField("id_persona", DecimalType(26, 0), true), 
+        StructField("anio", IntegerType, true), 
+        StructField("mes", IntegerType, true), 
+        StructField("provincia", IntegerType, true), 
+        StructField("canton", IntegerType, true), 
+        StructField("area", StringType, true), 
+        StructField("genero", StringType, true), 
+        StructField("edad", IntegerType, true), 
+        StructField("estado_civil", StringType, true), 
+        StructField("nivel_de_instruccion", StringType, true), 
+        StructField("etnia", StringType, true), 
+        StructField("ingreso_laboral", IntegerType, true), 
+        StructField("condicion_actividad", StringType, true), 
+        StructField("sectorizacion", StringType, true), 
+        StructField("grupo_ocupacion", StringType, true), 
+        StructField("rama_actividad", StringType, true), 
+        StructField("factor_expansion", DoubleType, true)
+    ));`
+
+3. Leemos el dataset, indicando que tiene encabezado y el delimitador dentro de `.option`, indicamos el directorio de nuestro dataset dentro de `.csv` debido a que el dataset es un archivo separado por comas (csv) y lo relacionamos con el esquema mediante `.schema` indicando aqui el nombre de la variable que le asignamos previamente
+
+`val data = spark
+          .read
+          .schema(mySchema)
+          .option("header", "true")
+          .option("delimiter", "\t")
+          .csv("C:/Proyecto/Datos_ENEMDU_PEA_v2.csv")`
+
+Y para ejemplificar una consulta dentro del dataset primero vamos a imprimir el esquema del mismo y finalmente consultar **¿CUÁL ES EL GRUPO ÉTNICO CON MENOR REMUNERACIÓN?**:
+
+
 
 # Bibliografía
 
