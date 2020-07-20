@@ -135,10 +135,15 @@ Para el presente proyecto se emplea principalmente el lenguaje de programación 
 
 Y para ejemplificar una consulta dentro del dataset primero vamos a imprimir el esquema del mismo y finalmente consultar **¿CUÁL ES EL GRUPO ÉTNICO CON MENOR REMUNERACIÓN?**:
 
+Luego de correr las sentencias respectivamente se presentan las salidas:
+
 1. `data.printSchema`
+
+![Esquema](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/spark_ejemplo1.png?raw=true)
+
 2. `data.groupBy("etnia").avg("ingreso_laboral").sort($"avg(ingreso_laboral)").show(1, false)`
 
-
+![Esquema2](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/spark_ejemplo2.png?raw=true)
 
 # Bibliografía
 
