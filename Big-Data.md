@@ -5,7 +5,8 @@ Se hace referencia a una cantidad enorme de datos existentes dentro de un datase
 Su complejidad radica en gran parte por los datos generados que se encuentran de forma no estructurada, como por ejemplo un dataset de una red social como Twitter, Facebook, información brindada por dispositivos, etc.
 
 ## BIBLIOGRAFÍA
-PowerData, G. (s. f.). Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad. PowerData. https://www.powerdata.es/big-data
-Apache Spark. (n.d.). Apache Spark Lightning-fast unified analytics engine. https://spark.apache.org/
-Carisio, E. (n.d.). ¿Qué es Big Data y para qué sirve? Ejemplos de uso. https://blog.mdcloud.es/que-es-big-data-y-para-que-sirve/
-Oracle. (n.d.). ¿Qué es big data? https://www.oracle.com/es/big-data/what-is-big-data.html
+* PowerData, G. (s. f.). Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad. PowerData. https://www.powerdata.es/big-data
+
+* Carisio, E. (n.d.). ¿Qué es Big Data y para qué sirve? Ejemplos de uso. https://blog.mdcloud.es/que-es-big-data-y-para-que-sirve/
+
+* Oracle. (n.d.). ¿Qué es big data? https://www.oracle.com/es/big-data/what-is-big-data.html
