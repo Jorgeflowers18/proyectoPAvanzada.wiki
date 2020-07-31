@@ -6,7 +6,7 @@ Los orígenes de los grandes conjuntos de datos se remontan a las décadas de lo
 
 A partir de esa problemática fue necesario desarrollar Hadoop con el objetivo de poder almacenar y analizar los datos recopilados, actualmente incluso se emplea Spark. Estos marcos de código facilitan el uso de los datos y más aún en la actualidad donde la tecnología es una herramienta indispensable tanto para la comunicación como para la investigación o el entretenimiento por lo que la cantidad de datos recopilados es mucho mayor.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_redesSociales.png?raw=true" width = "500"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/bigData_redesSociales.png?raw=true" width = "500"> </p>
 
 Esto se puede evidenciar por ejemplo en la plataforma YouTube, en donde inicialmente al usuario le aparece recomendaciones generales pero conforme el usuario realiza búsquedas, visualiza videos, reacciones y comentarios realizados a los mismos la página de inicio se ve afectada en el sentido de que cada que el usuario vuelve a acceder a la plataforma las sugerencias son realizadas en base al historial del usuario, es decir en base a las interacciones y los datos recopilados del usuario incluso para la publicidad mostrada al mismo
 
@@ -22,7 +22,7 @@ Su complejidad radica en gran parte por los datos generados que se encuentran de
 
 La mayoría de los expertos definen el big data mediante estos cinco criterios:
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/V_BigData.png?raw=true" width = "600"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/V_BigData.png?raw=true" width = "600"> </p>
 
 * **VOLUMEN**: El tamaño para ser considerado Big no está definido por lo tanto respecto al volumen es considerado cuando ya no es posible trabajarlo mediante herramientas convencionales.
 * **VELOCIDAD**: Hace referencia al aumento constante de los datos generados con cierta frecuencia y que requieren de una respuesta en tiempo real.
@@ -80,17 +80,17 @@ Los tipos se dan según su criterio
 
 ## Importancia
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_empresas.png?raw=true" width = "500"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/bigData_empresas.png?raw=true" width = "500"> </p>
 
 Se lo emplea mayormente en empresas esto le permite solucionar problemas que antes no era posible debido a la incapacidad de analizar los datos que requerían, así mismo permite idear nuevas estrategias de negocios en base al análisis, en otras palabras la importancia del big data en las empresas radica en conducir a la decisión más óptima y movimientos de negocio estratégico.
 
 Para tener una mejor idea de la cantidad de datos que deben ser tratados y la importancia de su análisis se puede ejemplificar mediante el área de la salud, específicamente en los hospitales.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/bigData_salud.png?raw=true" width = "500"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/bigData_salud.png?raw=true" width = "500"> </p>
 
 Generalizando, el proceso consiste en: La recolección de la mayor cantidad de datos posibles tantos los que provee el usuario inicialmente brinda para su historial clínico así como los datos que son recolectados de cada cita médica, la frecuencia de los mismos, enfermedades, diagnósticos. Específicamente el proceso es mucho más extenso, empezando por la codificación del material genético para tener un campo más amplio de los antecedentes médicos tanto del usuario como de sus predecesores para en base a este análisis poder identificar la mejor estrategia para prevenir enfermedades especialmente crónicas como es el cuidado de la dieta, identificar posibles alergias a variables del entorno mediante el monitoreo de los usuarios, analizando los datos brindados por los aparatos electrónicos de uso médico como el análisis de patrones de respiración.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/BigD_Conclusion.png?raw=true" width = "500"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/BigD_Conclusion.png?raw=true" width = "500"> </p>
 
 En conclusión, el análisis de Big Data ayuda a las organizaciones a aprovechar sus datos para crear nuevas estrategias y abre más oportunidades a la misma ya que podría mejorar las ganancias de la empresa al reducir costos al emplear tecnologías basadas en la nube así mismo por la velocidad de estos software no convencionales permiten dar una respuesta más veloz volviendo a la decisión a tomar más eficaz y finalmente estos datos extraídos dan el aporte de la innovación al encontrar las necesidades de los clientes para permitir ideas nuevas ideas de productos o servicioss.
 
