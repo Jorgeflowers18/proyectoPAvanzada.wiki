@@ -48,7 +48,7 @@ Primeramente vamos a indicar los requisitos para su instalación de forma local 
 
 1. Para la ejecución de Apache Spark es necesario que tenga instalada la Máquina Virtual de Java (JVM, por sus siglas en inglés), según la documentación de Spark funciona con **Java 8 o superior**, para verificar si se tiene instalado y su versión únicamente se debe dirigir a consola y digitar `java -version`.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/verificacionJava.PNG?raw=true" width = "700"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/verificacionJava.PNG?raw=true" width = "700"> </p>
 
 En este caso empleamos la [versión 8 de Java](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) y por la arquitectura de nuestro ordenador empleamos la versión de **64 bits**.
 
@@ -72,16 +72,16 @@ Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algú
 
 Primeramente debemos seleccionar el directorio, ahí es donde procedemos a descomprimir el archivo WinRAR descargado y va a contener elementos como los siguientes según lo descargado que en este caso fue la versión de Spark 2.4.6 con el paquete Hadoop 2.7:
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/captura_carpetaSpark.PNG" width = "700"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/captura_carpetaSpark.PNG" width = "700"> </p>
 
 Todo lo que necesitamos para ejecutar nuestra instalación de Apache Spark se encuentra dentro de su carpeta de instalación, específicamente en la carpeta 
 denominada _bin_ que es donde se encuentra el archivo para ejecutar nuestro entorno.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/captura_binSpark.PNG" width = "700"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/captura_binSpark.PNG" width = "700"> </p>
 
 Procedemos a copiar la ruta del directorio de spark, de la carpeta bin específicamente y nos dirigimos a la misma desde consola con el comando cd, por ejemplo: `cd C:\Users\luisf\spark-2.4.6-bin-hadoop2.7\bin` una vez que nos encontremos en la carpeta digitamos `spark-shell.cmd` y verificamos que se abre correctamente mostrando lo siguiente:
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/ejecucionSpark.PNG" width = "700"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/ejecucionSpark.PNG" width = "700"> </p>
 
 ## Manejo
 
@@ -139,11 +139,11 @@ Luego de correr las sentencias respectivamente se presentan las salidas:
 
 1. `data.printSchema`
 
-![Esquema](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/spark_ejemplo1.png?raw=true)
+![Esquema](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/spark_ejemplo1.png?raw=true)
 
 2. `data.groupBy("etnia").avg("ingreso_laboral").sort($"avg(ingreso_laboral)").show(1, false)`
 
-![Esquema2](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/spark_ejemplo2.png?raw=true)
+![Esquema2](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/spark_ejemplo2.png?raw=true)
 
 Así mismo podemos usar otras sentencias de tipo Scala empleando el DSL (Domain Specific Language) de SQL, como por ejemplo:
 
