@@ -2,7 +2,7 @@
 
 Apache spark es un framework desarrollado con fuente en el proyecto Apache, lo que significa que es Open Source, este framework es una evolución del Hadoop, ya que en Hadoop no se aprovechaba al máximo el procesamiento dividido. Como Macías, M., et. all (2016). declara, "spark es una plataforma diseñada para mejorar la velocidad y el rendimiento de las aplicaciones big data." Consta de diferentes APIs y módulos los cuales ayudan a través de el ciclo de vida del dato, como es el soporte para análisis interactivo de datos con su estrecha relación con SQL.
 
-<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/spark_logo.png" width = "700"> </p>
+<p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images_wiki/spark_logo.png" width = "700"> </p>
 
 ### ¿Quién creó Apache Spark?
 La idea del proyecto Apache Spark fue desarrollada por Matei Zaharia, informático especializado en grandes volúmenes de datos, sistemas distribuidos, y la computación en la nube. Es co-fundador y jefe de tecnología de Databricks, y un profesor asistente de ciencias de la computación en la Universidad de Stanford.
