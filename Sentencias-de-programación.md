@@ -75,6 +75,16 @@ Ordenación ascendente:
 
 `dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio")`
 
-Ordenación de forma descendente:
+Ordenación de forma descendente, se añade la sentencia .desc:
 
 `dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio".desc)`
+
+### print
+
+Imprime un resultado por consola, indicando los datos a presentar en la salida dentro de los paréntesis.
+
+* `println("Hola mundo")` -> Imprime como salida **Hola mundo** y realiza un salto de línea al final
+
+* `printf("%s\t%s\n", "Hola", "mundo")` -> Este tipo de print puede ser usado para dar un formato más detallado a la salida, inicialmente se indica la salida mediante formato y después recibe como parámetros valores que sean del mismo tipo de dato indicado inicialmente.
+
+%s: Cadena %d: Entero %f: Doble \n: Salto de linea \t: Tabulador
