@@ -142,3 +142,15 @@ Selecciona el valor cuantitativo más alto de una columna
 Selecciona el valor cuantitativo más alto de una columna
 
 `dataUrbano.min("ingreso_laboral")`
+***
+## Consultas SQL con Spark
+Es posible realizar consultas SQL con las propias sentencias SQL pero en Spark, esto se puede gracias a la siguiente sentencia:
+
+`spark.sql("""
+   *Consulta en SQL*
+""")
+    .where ("*Condiciones del where SQL*")
+    .show(false)`
+
+Gracias a esta estructura se le da la posibilidad a una persona que tenga conocimientos en SQL sentirse más cómodo y realizar las consultas con mayor facilidad.
+Para hacer esto primero se requiere haber cargado un dataframe, luego de tener el dataframe se lo tiene que convertir en una Vista o tabla para poder ser consultado con el intérprete de SQL, se utiliza la siguiente sentencia `*dataframe.CreateOrReplaceView("*NombreVista*")*`, de esta manera cuando escribamos las sentencias SQL se pondrá en el *FROM* el nombre de la vista que se creó. Se tiene que tomar en cuenta que la consulta realizada a través de este método ya no es un dataframe, es solo una sálida. 
