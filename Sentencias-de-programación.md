@@ -83,8 +83,32 @@ Ordenación de forma descendente, se añade la sentencia `.desc`:
 
 Imprime un resultado por consola, indicando los datos a presentar en la salida dentro de los paréntesis.
 
-* `println("Hola mundo")` -> Imprime como salida **Hola mundo** y realiza un salto de línea al final
+* `println("Hola mundo")` -> Imprime como salida **Hola mundo** y realiza un salto de línea al final.
 
 * `printf("%s\t%s\n", "Hola", "mundo")` -> Este tipo de print puede ser usado para dar un formato más detallado a la salida, inicialmente se indica la salida mediante formato y después recibe como parámetros valores que sean del mismo tipo de dato indicado inicialmente.
 
 %s: Cadena %d: Entero %f: Doble \n: Salto de linea \t: Tabulador
+
+### Parsing de datos
+
+Hace referencia a la conversión de un tipo de dato a otro, por ejemplo convertir un dato entero a un tipo doble
+
+`dato.toDouble()`
+
+### show 
+
+Muestra en pantalla los datos obtenidos del DataFrame
+
+`dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio").show(false)`
+
+Dejando únicamente show() no muestra el texto completo de algunos datos, al incluir como parámetro false mostrará el texto completo, si se desea visualizar más datos de los que permite por defecto se debe especificar la cantidad, por ejemplo `.show(30, false)`
+
+### display
+
+Databricks permite una variedad de visualizaciones además de un cuadro mediante la función `display`, permite elegir el tipo de salida, los colores así como permite la visualización de DataFrames, Imágenes, y Structured Streaming DataFrames.
+
+Por ejemplo:
+
+`diamonds_df = spark.read.csv("/databricks-datasets/Rdatasets/data-001/csv/ggplot2/diamonds.csv", header="true", inferSchema="true")`
+
+`display(diamonds_df.select("color","price").groupBy("color").agg(avg("price")))`
