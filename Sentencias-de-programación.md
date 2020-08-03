@@ -44,6 +44,6 @@ API de Spark en este caso empleado para manejar la data a través de sus funcion
 
 ### where
 
-La cláusula where sirve como filtro en base a una condición establecida, empleando operadores de comparación como: >, <, <=, >=, ===, !=. En el ejemplo a presentar por ejemplo únicamente tomará en cuenta las columnas del DataFrame en donde en base a la fila "área" pertenezcan solo al área Urbana o la Rural.
+La cláusula where sirve como filtro en base a una condición establecida, empleando operadores de comparación como: >, <, <=, >=, ===, !=. En el ejemplo a presentar por ejemplo únicamente tomará en cuenta las columnas del DataFrame en donde en base a la fila "área" pertenezcan solo al área Urbana o la Rural incluyendo más de una operación empleando los operadores and (`&&`) o empleando el or (`||`). Empleando el operador _and_ tiene que cumplir todas las condiciones mientras que en el operador _or_ será mostradas las columnas que cumplan cualquiera de las condiciones propuestas.
 
-`val dataUrbano = data.where($"area" === "1 - Urbana")`
+`val dataUrbano = data.where($"area" === "1 - Urbana" || $"area" === "1 - Urbana")`
