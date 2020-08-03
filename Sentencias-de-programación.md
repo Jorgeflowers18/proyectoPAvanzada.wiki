@@ -4,13 +4,13 @@ En el presente apartado se revisará superficialmente algunas de las sentencias 
 
 ### var / val
 
-* `var`: Variable de referencia, se le pueden asignar diferentes objetos siempre que sea del mismo tipo de dato con el que fue deteclarado var
+* `var`: Variable de referencia, se le pueden asignar diferentes objetos siempre que sea del mismo tipo de dato con el que fue declarado var
 
 `var x = 1;`
 
 `x: Int = 1 `
 
-* `val`: 
+* `val`: Es una referencia constante por lo que no se puede asignar un nuevo objeto a un val que ya se ha asignado.
 
 ### import
 
