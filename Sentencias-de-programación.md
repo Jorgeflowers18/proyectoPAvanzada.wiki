@@ -75,7 +75,7 @@ Ordenación ascendente:
 
 `dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio")`
 
-Ordenación de forma descendente, se añade la sentencia .desc:
+Ordenación de forma descendente, se añade la sentencia `.desc`:
 
 `dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio".desc)`
 
