@@ -33,7 +33,7 @@ Objeto que puede ser usado gracias a la importación realizada previamente `org.
 ### spark
 
 API de Spark en este caso empleado para manejar la data a través de sus funciones
-* `.read`: Lectura del archivo, incluye `.schema` que a su vez recibe como parámetro un esquema
+* `.read`: Lectura del archivo, incluye `.schema` que a su vez recibe como parámetro un esquema, permitiendo enlazarlos.
 * `.option`: Indicamos más detalles del documento dentro de los parámetros, por ejemplo `("header", "true")` para indicar que el documento posee encabezado y así mismo `("delimiter", "\t")` para especificar el separador.
 * `.csv`: Incluye la ruta en la que se encuentra el documento que en este caso fue importado a los archivos de databricks.
 
@@ -112,3 +112,11 @@ Por ejemplo:
 `diamonds_df = spark.read.csv("/databricks-datasets/Rdatasets/data-001/csv/ggplot2/diamonds.csv", header="true", inferSchema="true")`
 
 `display(diamonds_df.select("color","price").groupBy("color").agg(avg("price")))`
+
+### crosstab
+
+Permite la combinación de dos tablas del DataSet.
+
+### pivot
+
+Función similar a crosstab, diferenciandolo en que permite la combinación tanto de dos tablas o de más tablas del DataSet.
