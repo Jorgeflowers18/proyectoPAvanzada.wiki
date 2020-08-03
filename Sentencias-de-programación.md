@@ -32,7 +32,7 @@ Objeto que puede ser usado gracias a la importación realizada previamente `org.
 
 ### spark
 
-API de Spark en este caso empleado para manejar la data para emplear sus funciones
+API de Spark en este caso empleado para manejar la data a través de sus funciones
 * `.read`: Lectura del archivo, incluye `.schema` que a su vez recibe como parámetro un esquema
 * `.option`: Indicamos más detalles del documento dentro de los parámetros, por ejemplo `("header", "true")` para indicar que el documento posee encabezado y así mismo `("delimiter", "\t")` para especificar el separador.
 * `.csv`: Incluye la ruta en la que se encuentra el documento que en este caso fue importado a los archivos de databricks.
@@ -41,3 +41,9 @@ API de Spark en este caso empleado para manejar la data para emplear sus funcion
                 .option("header", "true")
                 .option("delimiter", "\t")
                 .csv("/FileStore/tables/Datos_ENEMDU_PEA_v2-2.csv")`
+
+### where
+
+La cláusula where sirve como filtro en base a una condición establecida, empleando operadores de comparación como: >, <, <=, >=, ===, !=. En el ejemplo a presentar por ejemplo únicamente tomará en cuenta las columnas del DataFrame en donde en base a la fila "área" pertenezcan solo al área Urbana o la Rural.
+
+`val dataUrbano = data.where($"area" === "1 - Urbana")`
