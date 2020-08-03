@@ -113,10 +113,30 @@ Por ejemplo:
 
 `display(diamonds_df.select("color","price").groupBy("color").agg(avg("price")))`
 
-### crosstab
+### stat.crosstab
 
 Permite la combinación de dos tablas del DataSet.
 
 ### pivot
 
 Función similar a crosstab, diferenciandolo en que permite la combinación tanto de dos tablas o de más tablas del DataSet.
+
+### agg
+
+Función de agregación
+
+### avg
+
+Función para calcular el promedio de una columna
+
+### max
+
+Selecciona el valor cuantitativo más alto de una columna
+
+`dataUrbano.max("ingreso_laboral")`
+
+### min
+
+Selecciona el valor cuantitativo más alto de una columna
+
+`dataUrbano.min("ingreso_laboral")`
