@@ -14,7 +14,7 @@ En el presente apartado se revisará superficialmente algunas de las sentencias 
 
 `var y = 1;`
 
-`y: Int = 1 `  _El valor de y no podrá ser reasignado después._
+`y: Int = 1 `  _El valor de y no podrá ser reasignado desp
 
 ### import
 
@@ -23,3 +23,9 @@ El emplear esta palabra reservada permite una o más clases de paquetes diferent
 * `import org.apache.spark.sql.types._`
 * `import sqlContext.implicits._`
 * `import org.apache.spark.sql.functions._`
+
+### StructType
+
+Objeto que puede ser usado gracias a la importación realizada previamente `org.apache.spark.sql.types._`. Recibe como parámetros los campos, en este caso dentro de `Array` para indicar su tipo de estructura y finalmente se establecerá el esquema dentro un objeto `StructField` que al mismo tiempo recibe tres parámetros, primero el nombre que se le va a asignar a ese campo, luego el tipo de dato a contener y finalmente indicar si puede recibir datos nulos (true/false).
+
+`val Schema = StructType( Array( StructField("id_persona", DecimalType(26, 0), true), StructField("anio", IntegerType, true), StructField("mes", IntegerType, true), StructField("provincia", IntegerType, true), StructField("canton", IntegerType, true), StructField("area", StringType, true), StructField("genero", StringType, true), StructField("edad", IntegerType, true), StructField("estado_civil", StringType, true), StructField("nivel_de_instruccion", StringType, true), StructField("etnia", StringType, true), StructField("ingreso_laboral", IntegerType, true), StructField("condicion_actividad", StringType, true), StructField("sectorizacion", StringType, true), StructField("grupo_ocupacion", StringType, true), StructField("rama_actividad", StringType, true), StructField("factor_expansion", DoubleType, true) ));`
