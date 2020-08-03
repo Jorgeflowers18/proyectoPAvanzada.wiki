@@ -44,6 +44,37 @@ API de Spark en este caso empleado para manejar la data a través de sus funcion
 
 ### where
 
-La cláusula where sirve como filtro en base a una condición establecida, empleando operadores de comparación como: >, <, <=, >=, ===, !=. En el ejemplo a presentar por ejemplo únicamente tomará en cuenta las columnas del DataFrame en donde en base a la fila "área" pertenezcan solo al área Urbana o la Rural incluyendo más de una operación empleando los operadores and (`&&`) o empleando el or (`||`). Empleando el operador _and_ tiene que cumplir todas las condiciones mientras que en el operador _or_ será mostradas las columnas que cumplan cualquiera de las condiciones propuestas.
+La cláusula where sirve como filtro en base a una condición establecida, empleando operadores de comparación como: >, <, <=, >=, ===, !=. En el ejemplo a presentar por ejemplo únicamente tomará en cuenta las fila del DataFrame en donde en base a la columna "área" pertenezcan solo al área Urbana o la Rural incluyendo más de una operación empleando los operadores and (`&&`) o empleando el or (`||`). Empleando el operador _and_ tiene que cumplir todas las condiciones mientras que en el operador _or_ será mostradas las columnas que cumplan cualquiera de las condiciones propuestas.
 
+Añadimos la columna de la siguiente forma `$"area"` para volverla objeto de tal forma que sea manejable.
 `val dataUrbano = data.where($"area" === "1 - Urbana" || $"area" === "1 - Urbana")`
+
+### select
+
+Selecciona en base al parámetro recibido, en este caso mostrará de las filas únicamente la columna indicada en el parámetro
+
+`dataUrbano.select("anio")`
+
+### groupBy()
+
+Sirve para agrupar valores similares en base a un parámetro, en este caso las agrupa por año.
+
+`dataUrbano.select("anio").groupBy("anio")`
+
+### count()
+
+Realiza un conteo secuencial de los datos existentes en base a un parámetro recibido, en este caso hace un conteo de cada agrupación por año.
+
+`dataUrbano.select("anio").groupBy("anio").count()`
+
+### orderBy()
+
+Ordena el resultado en base al criterio que reciba, en es te caso en base a la columna anio, por defecto ordena de forma ascendente.
+
+Ordenación ascendente:
+
+`dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio")`
+
+Ordenación de forma descendente:
+
+`dataUrbano.select("anio").groupBy("anio").count().orderBy($"anio".desc)`
