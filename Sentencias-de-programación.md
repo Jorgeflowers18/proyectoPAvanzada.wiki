@@ -29,3 +29,15 @@ El emplear esta palabra reservada permite una o más clases de paquetes diferent
 Objeto que puede ser usado gracias a la importación realizada previamente `org.apache.spark.sql.types._`. Recibe como parámetros los campos, en este caso dentro de `Array` para indicar su tipo de estructura y finalmente se establecerá el esquema dentro un objeto `StructField` que al mismo tiempo recibe tres parámetros, primero el nombre que se le va a asignar a ese campo, luego el tipo de dato a contener y finalmente indicar si puede recibir datos nulos (true/false).
 
 `val Schema = StructType( Array( StructField("id_persona", DecimalType(26, 0), true), StructField("anio", IntegerType, true), StructField("mes", IntegerType, true), StructField("provincia", IntegerType, true), StructField("canton", IntegerType, true), StructField("area", StringType, true), StructField("genero", StringType, true), StructField("edad", IntegerType, true), StructField("estado_civil", StringType, true), StructField("nivel_de_instruccion", StringType, true), StructField("etnia", StringType, true), StructField("ingreso_laboral", IntegerType, true), StructField("condicion_actividad", StringType, true), StructField("sectorizacion", StringType, true), StructField("grupo_ocupacion", StringType, true), StructField("rama_actividad", StringType, true), StructField("factor_expansion", DoubleType, true) ));`
+
+### spark
+
+API de Spark en este caso empleado para manejar la data para emplear sus funciones
+* `.read`: Lectura del archivo, incluye `.schema` que a su vez recibe como parámetro un esquema
+* `.option`: Indicamos más detalles del documento dentro de los parámetros, por ejemplo `("header", "true")` para indicar que el documento posee encabezado y así mismo `("delimiter", "\t")` para especificar el separador.
+* `.csv`: Incluye la ruta en la que se encuentra el documento que en este caso fue importado a los archivos de databricks.
+
+`val data = spark.read.schema(Schema)
+                .option("header", "true")
+                .option("delimiter", "\t")
+                .csv("/FileStore/tables/Datos_ENEMDU_PEA_v2-2.csv")`
