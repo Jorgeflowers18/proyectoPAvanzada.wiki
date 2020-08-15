@@ -14,7 +14,7 @@ Esto se puede evidenciar por ejemplo en la plataforma YouTube, en donde inicialm
 
 ## Definición
 
-Se hace referencia a una cantidad enorme de datos existentes dentro de un dataset que por lo tanto no es posible capturar o procesar su análisis mediante herramientas convencionales como lo son las bases de datos relacionales, paquetes de visualización, etc. Normalmente el tamaño para considerar al conjunto de datos no está definido, adicionalmente sse considera que respecto al tamaño va desde los 30 - 50 Terabytes a varios Petabytes aunque eso no se encuentra definido.
+Se hace referencia a una cantidad enorme de datos existentes dentro de un dataset que por lo tanto no es posible capturar o procesar su análisis mediante herramientas convencionales como lo son las bases de datos relacionales, paquetes de visualización, etc. Normalmente el tamaño para considerar al conjunto de datos no está definido, adicionalmente se considera que respecto al tamaño va desde los 30 - 50 Terabytes a varios Petabytes aunque eso no se encuentra definido.
 
 Su complejidad radica en gran parte por los datos generados que se encuentran de forma no estructurada y puede ser necesario complementarlo con datos estructurados para poder procesarlos. Todos estos datos son proporcionados especialmente , como por ejemplo un dataset de una red social como Twitter, Facebook, información brindada por dispositivos, etc. Según la empresa Gartner (s.f) el big data "[...] son activos de información de gran volumen, alta velocidad y/o gran variedad que exigen formas innovadoras y rentables de procesamiento de información que permiten obtener información mejorada, la toma de decisiones y la automatización de procesos".
 
@@ -34,7 +34,7 @@ La mayoría de los expertos definen el big data mediante estos cinco criterios:
 
 Aquí se muestra algunas de las herramientas empleadas hasta la actualidad para realizar análisis de Big Data, inicialmente mencionaremos a Hadoop al ser una de las herramientas no convencionales para tratar esta cantidad de datos.
 
-* **HADOOP:** Herramienta de código abierto que permite gestionar, analizar y procesar los datos. EMplea MapReduce, un modelo de programación que da soporte a la computación paralela.
+* **HADOOP:** Herramienta de código abierto que permite gestionar, analizar y procesar los datos. Emplea MapReduce, un modelo de programación que da soporte a la computación paralela.
 * **NoSQL:** Compensa su falta de garantía sobre la integridad de los datos mediante su escalabilidad y rendimiento.
 * **SPARK:** Framework de computación en clúster de código que permite trabajar en diferentes lenguaje, como es el caso de este proyecto que emplea Java, Scala y SQL; también da soporte para Python y R.
 * **STORM:** Sistema de código libre que permite procesar flujos ilimitados de datos en tiempo real en cualquier lenguaje de programación.
@@ -92,7 +92,7 @@ Generalizando, el proceso consiste en: La recolección de la mayor cantidad de d
 
 <p align = "center"> <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/BigD_Conclusion.png?raw=true" width = "500"> </p>
 
-En conclusión, el análisis de Big Data ayuda a las organizaciones a aprovechar sus datos para crear nuevas estrategias y abre más oportunidades a la misma ya que podría mejorar las ganancias de la empresa al reducir costos al emplear tecnologías basadas en la nube así mismo por la velocidad de estos software no convencionales permiten dar una respuesta más veloz volviendo a la decisión a tomar más eficaz y finalmente estos datos extraídos dan el aporte de la innovación al encontrar las necesidades de los clientes para permitir ideas nuevas ideas de productos o servicioss.
+En conclusión, el análisis de Big Data ayuda a las organizaciones a aprovechar sus datos para crear nuevas estrategias y abre más oportunidades a la misma ya que podría mejorar las ganancias de la empresa al reducir costos al emplear tecnologías basadas en la nube así mismo por la velocidad de estos software no convencionales permiten dar una respuesta más veloz volviendo a la decisión a tomar más eficaz y finalmente estos datos extraídos dan el aporte de la innovación al encontrar las necesidades de los clientes para permitir ideas nuevas ideas de productos o servicios.
 
 ## BIBLIOGRAFÍA
 
